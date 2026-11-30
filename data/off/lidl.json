@@ -227,11 +227,11 @@
   "categories": [
    "en:plant-based-foods-and-beverages",
    "en:plant-based-foods",
-   "en:cereals-and-potatoes",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:sweet-snacks",
    "en:cereals-and-their-products",
    "en:salty-snacks",
-   "en:sweet-snacks",
    "en:biscuits-and-cakes"
   ]
  },
@@ -463,8 +463,8 @@
   "fiber_g": null,
   "salt_g": 4.7,
   "categories": [
-   "en:meats-and-their-products",
    "en:snacks",
+   "en:meats-and-their-products",
    "en:salty-snacks",
    "en:meats",
    "en:chicken-and-its-products",
@@ -1507,11 +1507,11 @@
    "en:meats-and-their-products",
    "en:prepared-meats",
    "en:fish-and-meat-and-eggs",
+   "en:sausages",
+   "en:cooked-sausages",
    "en:offals",
    "en:black-and-white-puddings",
-   "en:tripe-dishes",
-   "en:black-pudding",
-   "en:kaszanka"
+   "en:tripe-dishes"
   ]
  },
  {
@@ -2038,7 +2038,7 @@
  {
   "barcode": "4056489617822",
   "name": "Mie noodles",
-  "brand": "LIDL",
+  "brand": "Vitasia",
   "quantity": "250 g",
   "package_g": 250.0,
   "kcal": 361.0,
@@ -4120,12 +4120,14 @@
   "fiber_g": null,
   "salt_g": 0.9,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
