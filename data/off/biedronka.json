@@ -618,12 +618,14 @@
   "fiber_g": 2.3,
   "salt_g": 0.8,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
@@ -639,12 +641,14 @@
   "fiber_g": 2.3,
   "salt_g": 0.8,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
@@ -2046,7 +2050,7 @@
  {
   "barcode": "5901588026381",
   "name": "Czeko tubka. Krem karmelowy",
-  "brand": "Lotte",
+  "brand": "E. Wedel",
   "quantity": "50 g",
   "package_g": 50.0,
   "kcal": 559.0,
@@ -2531,7 +2535,7 @@
  {
   "barcode": "5901588088563",
   "name": "E. Wedel Śmietankowe",
-  "brand": "Lotte",
+  "brand": "E. Wedel",
   "quantity": "60 g (90 ml)",
   "package_g": 60.0,
   "kcal": 353.0,
@@ -5693,8 +5697,8 @@
   "fiber_g": 1.8,
   "salt_g": 0.3,
   "categories": [
-   "en:breakfasts",
    "en:snacks",
+   "en:breakfasts",
    "en:spreads",
    "en:sweet-snacks",
    "en:sweet-spreads",
@@ -7145,8 +7149,8 @@
    "en:cereals-and-potatoes",
    "en:cereals-and-their-products",
    "en:breakfast-cereals",
-   "en:chocolate-cereals",
-   "en:extruded-cereals"
+   "en:extruded-cereals",
+   "en:chocolate-cereals"
   ]
  },
  {
@@ -8080,7 +8084,7 @@
  {
   "barcode": "5906425114047",
   "name": "Musztarda Jalapeño",
-  "brand": "Czas na Grill",
+  "brand": "Develey",
   "quantity": "440 g",
   "package_g": 440.0,
   "kcal": 97.0,
@@ -8168,12 +8172,14 @@
   "fiber_g": null,
   "salt_g": 1.5,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
@@ -9358,8 +9364,8 @@
    "en:plant-based-foods-and-beverages",
    "en:plant-based-foods",
    "en:legumes-and-their-products",
-   "en:legumes",
    "en:snacks",
+   "en:legumes",
    "en:salty-snacks",
    "en:appetizers",
    "en:nuts-and-their-products"
@@ -14788,12 +14794,14 @@
   "fiber_g": 6.3,
   "salt_g": 0.8,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
@@ -14809,12 +14817,14 @@
   "fiber_g": 5.2,
   "salt_g": 1.2,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
@@ -15370,8 +15380,8 @@
   "categories": [
    "en:plant-based-foods-and-beverages",
    "en:plant-based-foods",
-   "en:cereals-and-potatoes",
    "en:snacks",
+   "en:cereals-and-potatoes",
    "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",

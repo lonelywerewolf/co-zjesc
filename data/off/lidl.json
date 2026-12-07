@@ -491,8 +491,8 @@
    "en:cereals-and-potatoes",
    "en:cereals-and-their-products",
    "en:breakfast-cereals",
-   "en:chocolate-cereals",
-   "en:extruded-cereals"
+   "en:extruded-cereals",
+   "en:chocolate-cereals"
   ]
  },
  {
@@ -514,8 +514,8 @@
    "en:cereals-and-potatoes",
    "en:cereals-and-their-products",
    "en:breakfast-cereals",
-   "en:chocolate-cereals",
-   "en:extruded-cereals"
+   "en:extruded-cereals",
+   "en:chocolate-cereals"
   ]
  },
  {
@@ -2695,7 +2695,7 @@
    "en:cereals-and-their-products",
    "en:breakfast-cereals",
    "en:flakes",
-   "en:oats-and-their-products"
+   "en:cereal-flakes"
   ]
  },
  {
@@ -2718,7 +2718,7 @@
    "en:cereals-and-their-products",
    "en:breakfast-cereals",
    "en:flakes",
-   "en:oats-and-their-products"
+   "en:cereal-flakes"
   ]
  },
  {
@@ -4080,7 +4080,7 @@
   "protein_g": 6.0,
   "fat_g": 29.0,
   "carbs_g": 58.9,
-  "fiber_g": 16.0,
+  "fiber_g": 0.0,
   "salt_g": 0.3,
   "categories": [
    "en:snacks",
