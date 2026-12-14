@@ -9626,10 +9626,13 @@
   "salt_g": 2.1,
   "categories": [
    "en:meats-and-their-products",
-   "en:meats",
    "en:pork-and-its-products",
    "en:prepared-meats",
-   "en:pork"
+   "en:meats",
+   "en:sausages",
+   "en:pork",
+   "en:pre-cooked-sausages",
+   "en:frankfurter-sausages"
   ]
  },
  {
@@ -9917,12 +9920,14 @@
   "fiber_g": 2.9,
   "salt_g": null,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
@@ -14752,12 +14757,14 @@
   "fiber_g": 5.7,
   "salt_g": 0.9,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
@@ -14773,12 +14780,14 @@
   "fiber_g": 6.3,
   "salt_g": 0.7,
   "categories": [
+   "en:plant-based-foods-and-beverages",
+   "en:plant-based-foods",
    "en:snacks",
+   "en:cereals-and-potatoes",
+   "en:cereals-and-their-products",
    "en:salty-snacks",
    "en:appetizers",
-   "en:chips-and-fries",
-   "en:crisps",
-   "en:corn-chips"
+   "en:chips-and-fries"
   ]
  },
  {
